@@ -1,0 +1,43 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+.env.local
+.env.*.local
+
+# Flutter
+flutter-app/build/
+flutter-app/.dart_tool/
+flutter-app/.packages
+flutter-app/.pub/
+flutter-app/.flutter-plugins
+flutter-app/.flutter-plugins-dependencies
+flutter-app/pubspec.lock
+flutter-app/ios/Pods/
+flutter-app/ios/.symlinks/
+flutter-app/android/.gradle/
+flutter-app/android/app/build/
+flutter-app/android/local.properties
+flutter-app/.idea/
+flutter-app/*.iml
+flutter-app/.metadata
+
+# React / Vite
+admin-dashboard/node_modules/
+admin-dashboard/dist/
+admin-dashboard/build/
+admin-dashboard/.env
+admin-dashboard/.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
